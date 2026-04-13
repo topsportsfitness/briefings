@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Top Sports Fitness · Ausrichtung 2026</title>
+
+<style>
+:root{
+  --black:#000;
+  --dark:#0c0c0c;
+  --text:#f2f2f2;
+  --muted:#9c9c9c;
+  --accent:#f9b233;
+  --border:#202020;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+body{
+  font-family:system-ui,-apple-system,"Segoe UI";
+  background:linear-gradient(180deg,var(--black),var(--dark));
+  color:var(--text);
+  line-height:1.7;
+}
+section{
+  max-width:1200px;
+  margin:auto;
+  padding:7rem 2rem;
+  border-bottom:1px solid var(--border);
+}
+.fade{
+  opacity:0;
+  transform:translateY(40px);
+  transition:all .9s ease;
+}
+.fade.visible{opacity:1;transform:none}
+h1{font-size:clamp(3.2rem,6vw,5.2rem);line-height:1.05}
+h2{font-size:2.6rem;margin-bottom:1.2rem}
+h3{font-size:1.5rem;margin-bottom:.6rem}
+p{max-width:900px;font-size:1.15rem;color:var(--muted)}
+.lead{font-size:1.45rem;color:var(--text);margin-top:2rem}
+.accent{color:var(--accent);font-weight:600}
+
+/* Grid / Cards */
+.grid{display:grid;gap:2.5rem;margin-top:3rem}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.card{
+  border:1px solid var(--border);
+  border-radius:16px;
+  padding:2.7rem;
+  background:rgba(255,255,255,0.02);
+}
+
+/* Icon */
+.icon{
+  width:44px;height:44px;
+  border-radius:50%;
+  border:1px solid var(--accent);
+  display:flex;align-items:center;justify-content:center;
+  color:var(--accent);font-size:1.4rem;
+  margin-bottom:1rem;
+}
+
+/* Accordion */
+.accordion{margin-top:4rem}
+.acc-item{border-top:1px solid var(--border)}
+.acc-title{
+  display:flex;justify-content:space-between;align-items:center;
+  padding:2.7rem 0;cursor:pointer
+}
+.acc-title span{font-size:1.9rem;color:var(--accent)}
+.acc-content{max-height:0;overflow:hidden;transition:max-height .9s ease}
+.acc-inner{padding-bottom:3.5rem}
+.acc-item.active .acc-content{max-height:5000px}
+
+/* Timeline */
+.timeline{margin-top:4rem}
+.step{
+  display:grid;
+  grid-template-columns:60px 1fr;
+  gap:2rem;
+  margin-bottom:3.7rem
+}
+.dot{width:18px;height:18px;border-radius:50%;background:var(--accent);margin-top:.4rem}
+.line{width:2px;background:var(--border);margin:auto;flex-grow:1}
+
+/* KPI */
+.kpi-block{
+  border-left:4px solid var(--accent);
+  padding-left:1.5rem;
+  margin-top:2.5rem
+}
+
+footer{text-align:center;padding:4rem 2rem;color:var(--muted)}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="fade">
+  <h1>Ausrichtung 2026<br><span class="accent">Top Sports Fitness</span></h1>
+  <p class="lead">
+    Wir starten nicht mit Marketing.<br>
+    Nicht mit Preisen. Nicht mit Geräten.<br>
+    <span class="accent">Wir starten mit Verhalten – auf der Trainingsfläche.</span>
+  </p>
+</section>
+
+<!-- AFT HERO -->
+<section class="fade">
+  <div style="border-left:6px solid var(--accent);padding-left:2rem;">
+    <h2>Unsere erste Maßnahme</h2>
+    <p class="lead">
+      Active Floor Time (AFT)<br>
+      <span class="accent">Der neue Betreuungs‑Standard bei Top Sports Fitness.</span>
+    </p>
+  </div>
+
+  <div class="grid grid-3">
+    <div class="card">
+      <div class="icon">👣</div>
+      <h3>Präsenz</h3>
+      <p>Trainer sind sichtbar, aktiv und ansprechbar auf der Trainingsfläche.</p>
+    </div>
+    <div class="card">
+      <div class="icon">🧠</div>
+      <h3>Trainingssicherheit</h3>
+      <p>Fehler, Unsicherheiten und Abbruchrisiken werden früh erkannt.</p>
+    </div>
+    <div class="card">
+      <div class="icon">🤝</div>
+      <h3>Bindung</h3>
+      <p>Beziehung entsteht durch viele kurze Kontakte – nicht durch Vertragslaufzeiten.</p>
+    </div>
+  </div>
+</section>
+
+<!-- AFT DETAIL -->
+<section class="fade">
+  <h2>Active Floor Time im Detail</h2>
+
+  <div class="accordion">
+    <!-- DEFINITION -->
+    <div class="acc-item">
+      <div class="acc-title"><h3>✅ Definition</h3><span>+</span></div>
+      <div class="acc-content">
+        <div class="acc-inner">
+          <p>
+            Active Floor Time ist eine <strong>fest definierte Betreuungszeit</strong>,
+            in der Trainer ausschließlich auf der Trainingsfläche präsent sind
+            und aktiv mit Mitgliedern interagieren.
+          </p>
+          <p class="accent">
+            Kein Event. Keine Zusatzaufgabe. Kein Verkaufstool.
+            Sondern fixer Bestandteil unseres Betreuungsmodells.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ZIEL -->
+    <div class="acc-item">
+      <div class="acc-title"><h3>🎯 Ziel der AFT</h3><span>+</span></div>
+      <div class="acc-content">
+        <div class="acc-inner">
+          <ul>
+            <li>✅ regelmäßige persönliche Ansprache</li>
+            <li>✅ höhere Trainingsqualität</li>
+            <li>✅ stärkere emotionale Bindung</li>
+            <li>✅ frühes Erkennen von Abbruchrisiken</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- RAHMEN -->
+    <div class="acc-item">
+      <div class="acc-title"><h3>📌 Verbindliche Rahmenbedingungen</h3><span>+</span></div>
+      <div class="acc-content">
+        <div class="acc-inner">
+          <ul>
+            <li>⏱ feste Zeitfenster (standortspezifisch, dauerhaft gleich)</li>
+            <li>📅 klar im Dienstplan gekennzeichnet</li>
+            <li>🕐 mind. 1 Stunde pro Tag oder feste Slots pro Woche</li>
+          </ul>
+          <p><strong>Während der AFT gilt:</strong></p>
+          <ul>
+            <li>❌ keine Theke · kein Handy · kein Büro · keine Reinigung</li>
+            <li>✅ volle Präsenz ausschließlich auf der Fläche</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ERSTE STEPS -->
+<section class="fade">
+  <h2>Erste Steps – ab jetzt umsetzbar</h2>
+  <p class="lead">
+    AFT startet nicht irgendwann.<br>
+    <span class="accent">AFT startet jetzt.</span>
+  </p>
+
+  <div class="grid grid-3">
+    <div class="card"><div class="icon">1️⃣</div><h3>Zeitfenster festlegen</h3><p>Feste AFT‑Zeiten pro Club definieren.</p></div>
+    <div class="card"><div class="icon">2️⃣</div><h3>Dienstplan anpassen</h3><p>AFT klar kennzeichnen – ohne Parallelaufgaben.</p></div>
+    <div class="card"><div class="icon">3️⃣</div><h3>Team briefen</h3><p>Definition, Regeln & Gesprächs‑Muster erklären.</p></div>
+    <div class="card"><div class="icon">4️⃣</div><h3>Vorleben</h3><p>Clubleitung sichtbar auf der Fläche.</p></div>
+    <div class="card"><div class="icon">5️⃣</div><h3>Beobachten</h3><p>Wirkung spüren – nicht tot dokumentieren.</p></div>
+    <div class="card"><div class="icon">6️⃣</div><h3>Wirkung besprechen</h3><p>Was verändert sich im Alltag?</p></div>
+  </div>
+</section>
+
+<!-- KPI SECTION -->
+<section class="fade">
+  <h2>Wie wir AFT messbar machen</h2>
+  <p class="lead">
+    Wir messen nicht Beschäftigung.<br>
+    <span class="accent">Wir messen Wirkung.</span>
+  </p>
+
+  <div class="kpi-block">
+    <h3>✅ Führungs‑ & Qualitäts‑KPIs</h3>
+    <ul>
+      <li>Anteil Mitglieder mit aktivem Trainingsplan</li>
+      <li>regelmäßige abgeschlossene Check‑Gespräche</li>
+      <li>sichtbare Trainer‑Präsenz während AFT</li>
+      <li>Feedback von Mitgliedern zur Betreuung</li>
+    </ul>
+  </div>
+
+  <div class="kpi-block">
+    <h3>🤝 Bindungs‑KPIs</h3>
+    <ul>
+      <li>Kündigungen <strong>mit</strong> vs. <strong>ohne</strong> Gespräch</li>
+      <li>Vertragsverlängerungsquote</li>
+      <li>aktive Nutzung nach 3 / 6 / 12 Monaten</li>
+    </ul>
+  </div>
+
+  <div class="kpi-block">
+    <h3>📈 Wirtschaftliche Wirkung</h3>
+    <ul>
+      <li>Sinkende Preisdiskussionen</li>
+      <li>Upgrades durch Betreuung</li>
+      <li>Weiterempfehlungen</li>
+    </ul>
+  </div>
+
+  <p class="accent" style="margin-top:3rem;font-size:1.25rem;">
+    KPI‑Ziel: Wirkung erkennen – nicht Druck erzeugen.
+  </p>
+</section>
+
+<!-- TIMELINE -->
+<section class="fade">
+  <h2>Timeline 2026</h2>
+  <div class="timeline">
+    <div class="step">
+      <div><div class="dot"></div><div class="line"></div></div>
+      <div><h3>Q2 · AFT etablieren</h3><p class="accent">AFT ist sichtbar – Diskussion beendet.</p></div>
+    </div>
+    <div class="step">
+      <div><div class="dot"></div><div class="line"></div></div>
+      <div><h3>Q3 · Wirkung nutzen</h3><p class="accent">Bindung steigt, Preisdiskussionen sinken.</p></div>
+    </div>
+    <div class="step">
+      <div><div class="dot"></div></div>
+      <div><h3>Q4 · Stabil wachsen</h3><p class="accent">Qualität als Wettbewerbsvorteil.</p></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+Top Sports Fitness · Führungsmaßnahme 2026
+</footer>
+
+<script>
+document.querySelectorAll(".acc-title").forEach(t=>{
+  t.addEventListener("click",()=>t.parentElement.classList.toggle("active"));
+});
+const obs=new IntersectionObserver(e=>{
+  e.forEach(x=>x.isIntersecting&&x.target.classList.add("visible"));
+},{threshold:.2});
+document.querySelectorAll(".fade").forEach(f=>obs.observe(f));
+</script>
+
+</body>
+</html>
